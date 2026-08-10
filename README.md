@@ -74,4 +74,4 @@ If you have suggestions for additional public-source frameworks to incorporate, 
 
 ## Author
 
-Built by [Veronica L.](https://www.linkedin.com/in/veronicalegalengineer/) — Legal Engineer, eDiscovery & Investigations, AmLaw 100.
+Built by [Veronica L.](https://www.linkedin.com/in/veronica-builds/) — Legal Engineer, eDiscovery & Investigations, AmLaw 100.
